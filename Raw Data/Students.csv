@@ -1,0 +1,101 @@
+student_id,full_name,gender,dob,phone_number,email,city,registration_date,education_level,status
+1,Rohit Sharma,Male,2018-03-12 00:00:00,9862843555,student1@mail.com,Guntur,2024-04-07 00:00:00,Post Graduate,Completed
+2,Mahesh Reddy,Female,2015-09-26 00:00:00,9539482352,student2@mail.com,Kurnool,2023-07-19 00:00:00,Post Graduate,Completed
+3,Pooja Das,Male,2019-04-30 00:00:00,9161323478,student3@mail.com,Warangal,2024-05-19 00:00:00,Post Graduate,Active
+4,Ramesh Yadav,Male,2013-05-18 00:00:00,9239412267,student4@mail.com,Warangal,2023-04-05 00:00:00,Post Graduate,Active
+5,Pavan Joshi,Male,2012-11-12 00:00:00,9172863490,student5@mail.com,Tirupati,2023-11-26 00:00:00,Degree,Active
+6,Prasad Babu,Male,2017-12-05 00:00:00,9592038672,student6@mail.com,Warangal,2024-05-10 00:00:00,Post Graduate,Completed
+7,Keerthi Joshi,Male,2015-04-17 00:00:00,9642933009,student7@mail.com,Kurnool,2024-01-13 00:00:00,Intermediate,Completed
+8,Sridhar Nair,Male,2012-02-23 00:00:00,9805864816,student8@mail.com,Warangal,2024-04-11 00:00:00,Degree,Completed
+9,Pooja Verma,Male,2015-09-11 00:00:00,9656164060,student9@mail.com,Guntur,2023-06-19 00:00:00,Post Graduate,Active
+10,Manikanta Gupta,Male,2016-05-20 00:00:00,9427198552,student10@mail.com,Guntur,2023-03-01 00:00:00,Intermediate,Dropped
+11,Manikanta Babu,Male,2014-07-01 00:00:00,9644525848,student11@mail.com,Warangal,2023-06-15 00:00:00,Post Graduate,Dropped
+12,Deepak Babu,Female,2019-05-03 00:00:00,9120593874,student12@mail.com,Tirupati,2023-07-12 00:00:00,Intermediate,Dropped
+13,Sridhar Iyer,Female,2015-01-11 00:00:00,9121517749,student13@mail.com,Tirupati,2024-06-04 00:00:00,Degree,Dropped
+14,Anusha Naidu,Female,2016-04-10 00:00:00,9223286505,student14@mail.com,Warangal,2023-02-20 00:00:00,Post Graduate,Dropped
+15,Suma Das,Female,2013-05-06 00:00:00,9338983077,student15@mail.com,Visakhapatnam,2023-08-11 00:00:00,Degree,Dropped
+16,Mahesh Babu,Male,2014-11-19 00:00:00,9262168271,student16@mail.com,Guntur,2024-03-10 00:00:00,Intermediate,Completed
+17,Deepak Naidu,Male,2015-08-24 00:00:00,9410136241,student17@mail.com,Vijayawada,2024-03-31 00:00:00,Intermediate,Completed
+18,Vikram Kumar,Female,2014-02-23 00:00:00,9954522307,student18@mail.com,Kurnool,2023-01-20 00:00:00,Intermediate,Dropped
+19,Anusha Naidu,Male,2012-08-14 00:00:00,9415366739,student19@mail.com,Guntur,2024-06-07 00:00:00,Degree,Completed
+20,Suma Reddy,Male,2013-02-02 00:00:00,9139147054,student20@mail.com,Guntur,2023-01-06 00:00:00,Degree,Completed
+21,Vikram Sharma,Female,2012-04-13 00:00:00,9266585469,student21@mail.com,Hyderabad,2023-01-02 00:00:00,Intermediate,Active
+22,Vikram Naidu,Female,2017-01-05 00:00:00,9373339414,student22@mail.com,Vijayawada,2023-10-20 00:00:00,Post Graduate,Active
+23,Suma Gupta,Female,2016-03-12 00:00:00,9854425923,student23@mail.com,Visakhapatnam,2024-02-14 00:00:00,Post Graduate,Completed
+24,Neha Das,Male,2011-07-18 00:00:00,9815762795,student24@mail.com,Visakhapatnam,2024-02-10 00:00:00,Post Graduate,Dropped
+25,Sai Chowdary,Female,2016-09-25 00:00:00,9486511875,student25@mail.com,Kurnool,2023-03-17 00:00:00,Degree,Active
+26,Pooja Verma,Male,2011-12-10 00:00:00,9200961300,student26@mail.com,Hyderabad,2023-11-17 00:00:00,Degree,Dropped
+27,Vamsi Yadav,Male,2013-08-04 00:00:00,9291319143,student27@mail.com,Tirupati,2024-01-11 00:00:00,Intermediate,Completed
+28,Ravi Chowdary,Male,2012-02-12 00:00:00,9834133364,student28@mail.com,Visakhapatnam,2024-03-30 00:00:00,Post Graduate,Completed
+29,Mahesh Kumar,Male,2014-08-09 00:00:00,9813320412,student29@mail.com,Kurnool,2023-05-11 00:00:00,Degree,Active
+30,Ravi Das,Male,2019-07-22 00:00:00,9945548081,student30@mail.com,Guntur,2023-11-03 00:00:00,Post Graduate,Active
+31,Arun Gupta,Male,2018-04-25 00:00:00,9327804731,student31@mail.com,Warangal,2023-05-24 00:00:00,Intermediate,Completed
+32,Madhu Das,Male,2011-06-28 00:00:00,9175598761,student32@mail.com,Visakhapatnam,2023-06-07 00:00:00,Intermediate,Dropped
+33,Suresh Nair,Female,2017-02-17 00:00:00,9590339114,student33@mail.com,Kurnool,2024-02-29 00:00:00,Post Graduate,Dropped
+34,Ravi Kumar,Male,2015-04-27 00:00:00,9773990116,student34@mail.com,Visakhapatnam,2024-08-01 00:00:00,Post Graduate,Dropped
+35,Deepak Das,Male,2017-06-07 00:00:00,9734473821,student35@mail.com,Vijayawada,2023-07-09 00:00:00,Degree,Active
+36,Vamsi Babu,Male,2014-07-12 00:00:00,9120832189,student36@mail.com,Visakhapatnam,2024-06-05 00:00:00,Post Graduate,Completed
+37,Manikanta Joshi,Male,2015-11-14 00:00:00,9100268969,student37@mail.com,Warangal,2023-11-01 00:00:00,Post Graduate,Active
+38,Naveen Sharma,Female,2017-10-16 00:00:00,9201636931,student38@mail.com,Warangal,2023-12-29 00:00:00,Intermediate,Completed
+39,Deepak Patel,Female,2018-09-14 00:00:00,9955494390,student39@mail.com,Warangal,2024-08-23 00:00:00,Post Graduate,Completed
+40,Karthik Babu,Female,2018-12-29 00:00:00,9812962854,student40@mail.com,Hyderabad,2023-11-27 00:00:00,Intermediate,Active
+41,Mahesh Shetty,Male,2016-11-24 00:00:00,9731952227,student41@mail.com,Guntur,2023-12-13 00:00:00,Degree,Completed
+42,Pavan Reddy,Male,2016-04-15 00:00:00,9283124029,student42@mail.com,Visakhapatnam,2024-04-04 00:00:00,Degree,Dropped
+43,Deepak Naidu,Male,2015-09-25 00:00:00,9736809273,student43@mail.com,Kurnool,2023-01-10 00:00:00,Degree,Dropped
+44,Naveen Babu,Male,2014-04-29 00:00:00,9107707111,student44@mail.com,Guntur,2023-09-23 00:00:00,Intermediate,Active
+45,Sridhar Chowdary,Male,2017-11-14 00:00:00,9574526902,student45@mail.com,Warangal,2023-12-22 00:00:00,Post Graduate,Completed
+46,Sirisha Babu,Female,2018-08-24 00:00:00,9989097962,student46@mail.com,Kurnool,2023-10-03 00:00:00,Post Graduate,Completed
+47,Rohit Joshi,Male,2017-09-01 00:00:00,9435566614,student47@mail.com,Visakhapatnam,2023-12-31 00:00:00,Degree,Dropped
+48,Ravi Yadav,Female,2012-05-17 00:00:00,9286343091,student48@mail.com,Guntur,2024-08-14 00:00:00,Degree,Completed
+49,Ravi Nair,Female,2019-07-31 00:00:00,9515380697,student49@mail.com,Kurnool,2023-01-11 00:00:00,Degree,Completed
+50,Vamsi Shetty,Female,2013-06-20 00:00:00,9153864367,student50@mail.com,Kurnool,2023-02-09 00:00:00,Post Graduate,Completed
+51,Suma Chowdary,Male,2017-08-09 00:00:00,9642758455,student51@mail.com,Hyderabad,2024-04-28 00:00:00,Post Graduate,Completed
+52,Manikanta Sharma,Male,2018-10-03 00:00:00,9521042559,student52@mail.com,Hyderabad,2023-09-07 00:00:00,Intermediate,Active
+53,Manikanta Shetty,Female,2017-09-26 00:00:00,9128644076,student53@mail.com,Tirupati,2024-02-07 00:00:00,Post Graduate,Active
+54,Madhu Kumar,Male,2017-07-12 00:00:00,9768228601,student54@mail.com,Warangal,2024-01-15 00:00:00,Post Graduate,Dropped
+55,Arun Kumar,Male,2014-04-10 00:00:00,9622206895,student55@mail.com,Visakhapatnam,2023-09-23 00:00:00,Post Graduate,Active
+56,Anil Reddy,Male,2015-10-05 00:00:00,9677726354,student56@mail.com,Warangal,2024-06-17 00:00:00,Post Graduate,Dropped
+57,Sirisha Verma,Female,2011-12-26 00:00:00,9575126679,student57@mail.com,Tirupati,2023-08-14 00:00:00,Post Graduate,Dropped
+58,Sirisha Reddy,Male,2018-08-05 00:00:00,9959409451,student58@mail.com,Visakhapatnam,2023-06-10 00:00:00,Post Graduate,Completed
+59,Naveen Patel,Female,2012-02-26 00:00:00,9921756008,student59@mail.com,Tirupati,2024-03-10 00:00:00,Post Graduate,Dropped
+60,Deepak Reddy,Male,2012-06-09 00:00:00,9356444679,student60@mail.com,Visakhapatnam,2023-02-10 00:00:00,Post Graduate,Dropped
+61,Arun Joshi,Male,2017-11-15 00:00:00,9409646497,student61@mail.com,Tirupati,2023-03-20 00:00:00,Intermediate,Completed
+62,Rohit Iyer,Female,2011-10-02 00:00:00,9913252897,student62@mail.com,Kurnool,2024-04-26 00:00:00,Degree,Active
+63,Teja Kumar,Male,2012-03-21 00:00:00,9681432967,student63@mail.com,Tirupati,2023-03-08 00:00:00,Post Graduate,Completed
+64,Deepak Reddy,Female,2019-08-03 00:00:00,9753303567,student64@mail.com,Visakhapatnam,2023-01-10 00:00:00,Intermediate,Active
+65,Sirisha Joshi,Female,2013-07-23 00:00:00,9671820054,student65@mail.com,Kurnool,2023-02-12 00:00:00,Intermediate,Active
+66,Sirisha Kumar,Female,2012-03-21 00:00:00,9871598082,student66@mail.com,Hyderabad,2023-06-09 00:00:00,Post Graduate,Completed
+67,Neha Verma,Male,2015-08-07 00:00:00,9764651335,student67@mail.com,Visakhapatnam,2023-03-19 00:00:00,Intermediate,Completed
+68,Vamsi Reddy,Female,2016-03-30 00:00:00,9628682929,student68@mail.com,Vijayawada,2023-04-25 00:00:00,Post Graduate,Completed
+69,Sridhar Chowdary,Male,2016-08-16 00:00:00,9300391404,student69@mail.com,Tirupati,2024-07-28 00:00:00,Post Graduate,Completed
+70,Suresh Sharma,Female,2017-05-12 00:00:00,9847084945,student70@mail.com,Warangal,2023-01-11 00:00:00,Degree,Completed
+71,Anusha Chowdary,Male,2015-05-12 00:00:00,9429629850,student71@mail.com,Vijayawada,2023-03-02 00:00:00,Degree,Completed
+72,Pooja Verma,Female,2013-12-20 00:00:00,9541706474,student72@mail.com,Warangal,2023-07-09 00:00:00,Post Graduate,Dropped
+73,Rohit Shetty,Female,2017-12-13 00:00:00,9851776934,student73@mail.com,Vijayawada,2024-01-07 00:00:00,Degree,Completed
+74,Sridhar Sharma,Male,2018-07-18 00:00:00,9846265336,student74@mail.com,Hyderabad,2023-08-30 00:00:00,Post Graduate,Completed
+75,Akhil Naidu,Male,2016-06-17 00:00:00,9767609160,student75@mail.com,Kurnool,2023-05-28 00:00:00,Degree,Active
+76,Teja Joshi,Male,2012-11-18 00:00:00,9877476106,student76@mail.com,Vijayawada,2023-09-16 00:00:00,Intermediate,Active
+77,Deepak Verma,Male,2014-11-04 00:00:00,9422433189,student77@mail.com,Hyderabad,2024-03-19 00:00:00,Post Graduate,Active
+78,Suresh Chowdary,Male,2013-06-26 00:00:00,9410037260,student78@mail.com,Guntur,2023-09-04 00:00:00,Intermediate,Active
+79,Ravi Verma,Male,2016-01-25 00:00:00,9218854755,student79@mail.com,Vijayawada,2024-05-13 00:00:00,Post Graduate,Active
+80,Sirisha Sharma,Male,2017-06-13 00:00:00,9580651172,student80@mail.com,Vijayawada,2024-02-24 00:00:00,Degree,Completed
+81,Madhu Gupta,Male,2014-11-23 00:00:00,9293677958,student81@mail.com,Kurnool,2023-01-15 00:00:00,Post Graduate,Completed
+82,Keerthi Verma,Female,2015-05-30 00:00:00,9336275907,student82@mail.com,Warangal,2023-06-28 00:00:00,Degree,Completed
+83,Harsha Naidu,Male,2015-02-12 00:00:00,9182217891,student83@mail.com,Kurnool,2024-03-21 00:00:00,Degree,Dropped
+84,Sirisha Reddy,Male,2012-05-01 00:00:00,9683517457,student84@mail.com,Kurnool,2023-07-26 00:00:00,Intermediate,Active
+85,Pavan Shetty,Female,2015-11-26 00:00:00,9588422058,student85@mail.com,Vijayawada,2023-10-13 00:00:00,Post Graduate,Active
+86,Lakshmi Das,Female,2017-10-08 00:00:00,9814651319,student86@mail.com,Guntur,2024-05-18 00:00:00,Intermediate,Dropped
+87,Akhil Shetty,Male,2017-07-02 00:00:00,9164523361,student87@mail.com,Warangal,2023-11-22 00:00:00,Intermediate,Dropped
+88,Arun Shetty,Male,2019-07-24 00:00:00,9922908575,student88@mail.com,Tirupati,2024-01-11 00:00:00,Intermediate,Active
+89,Naveen Sharma,Female,2015-02-17 00:00:00,9885360552,student89@mail.com,Visakhapatnam,2024-05-22 00:00:00,Post Graduate,Dropped
+90,Teja Reddy,Male,2013-10-15 00:00:00,9925895663,student90@mail.com,Warangal,2023-04-05 00:00:00,Degree,Active
+91,Naveen Nair,Female,2016-07-02 00:00:00,9460687567,student91@mail.com,Visakhapatnam,2023-08-25 00:00:00,Intermediate,Dropped
+92,Divya Naidu,Male,2011-07-08 00:00:00,9864480237,student92@mail.com,Hyderabad,2023-06-09 00:00:00,Post Graduate,Completed
+93,Prasad Babu,Male,2014-11-06 00:00:00,9381400268,student93@mail.com,Kurnool,2023-08-11 00:00:00,Degree,Dropped
+94,Vamsi Das,Male,2015-01-10 00:00:00,9875062543,student94@mail.com,Warangal,2024-02-24 00:00:00,Degree,Completed
+95,Ramesh Kumar,Male,2014-02-10 00:00:00,9926125696,student95@mail.com,Warangal,2024-07-04 00:00:00,Degree,Active
+96,Suresh Babu,Male,2015-01-02 00:00:00,9394374225,student96@mail.com,Kurnool,2023-04-21 00:00:00,Degree,Completed
+97,Lakshmi Sharma,Female,2013-03-01 00:00:00,9310586281,student97@mail.com,Visakhapatnam,2023-05-18 00:00:00,Degree,Dropped
+98,Rohit Kumar,Female,2015-08-01 00:00:00,9863303301,student98@mail.com,Visakhapatnam,2023-06-25 00:00:00,Post Graduate,Completed
+99,Divya Kumar,Male,2012-02-19 00:00:00,9413697846,student99@mail.com,Hyderabad,2023-10-29 00:00:00,Degree,Active
+100,Student_100,Male,2017-03-15 00:00:00,9485455496,student100@mail.com,Kurnool,2023-02-25 00:00:00,Intermediate,Active

@@ -1,0 +1,11 @@
+course_id,course_name,category,duration_months,fee,trainer_name,start_date,end_date
+1,Group 1,Banking,8,7335.18,Manoj Gupta,2023-03-12 00:00:00,2023-07-26 00:00:00
+2,Group 2,Banking,9,16008.24,Vijay Rao,2023-01-06 00:00:00,2023-08-10 00:00:00
+3,Group 3,UPSC,11,11755.88,Suresh Reddy,2023-02-03 00:00:00,2023-07-22 00:00:00
+4,Police,Banking,9,17314.85,Anita Sharma,2023-05-11 00:00:00,2023-08-14 00:00:00
+5,Civils,Banking,10,8364.29,Ravi Kumar,2023-02-16 00:00:00,2023-12-23 00:00:00
+6,SSC,UPSC,6,19204.48,Ravi Kumar,2023-01-15 00:00:00,2023-07-10 00:00:00
+7,Railways,Banking,10,18610.26,Manoj Gupta,2023-03-27 00:00:00,2023-10-07 00:00:00
+8,Constable,UPSC,11,11211.38,Anita Sharma,2023-05-10 00:00:00,2023-11-13 00:00:00
+9,SI Coaching,State PSC,4,9591.28,Vijay Rao,2023-05-07 00:00:00,2023-08-04 00:00:00
+10,Banking,Police,12,19772.04,Anita Sharma,2023-02-25 00:00:00,2023-10-16 00:00:00

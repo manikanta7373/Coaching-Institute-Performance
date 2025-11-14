@@ -1,0 +1,26 @@
+placement_id,student_id,exam_name,post_name,department,placement_date,salary
+1,1,Group 3,Junior Assistant,Secretariat,2024-02-18 00:00:00,55769
+2,2,Civils,Administrative Officer,Education Dept,2024-09-10 00:00:00,71179
+3,84,Civils,Constable,Secretariat,2024-04-23 00:00:00,59074
+4,60,Police,Administrative Officer,Secretariat,2024-01-11 00:00:00,71276
+5,30,Group 1,Sub Inspector,Education Dept,2024-04-05 00:00:00,71540
+6,19,Group 2,Junior Assistant,Revenue Dept,2024-11-02 00:00:00,70551
+7,47,Police,Constable,Secretariat,2024-04-10 00:00:00,74068
+8,29,Group 3,Sub Inspector,Revenue Dept,2024-03-21 00:00:00,41168
+9,66,Group 3,Deputy Collector,Secretariat,2024-12-13 00:00:00,39939
+10,23,Group 1,Constable,Education Dept,2024-12-25 00:00:00,57705
+11,33,Group 3,Deputy Collector,Education Dept,2024-01-04 00:00:00,64160
+12,59,Group 2,Deputy Collector,Civil Services,2024-02-19 00:00:00,63433
+13,64,Group 2,Constable,Secretariat,2024-05-27 00:00:00,30022
+14,63,Group 3,Administrative Officer,Revenue Dept,2024-06-11 00:00:00,63163
+15,65,Police,Deputy Collector,Civil Services,2024-12-17 00:00:00,76961
+16,48,Group 1,Sub Inspector,Education Dept,2024-11-13 00:00:00,66044
+17,51,Police,Sub Inspector,Civil Services,2024-03-02 00:00:00,68788
+18,27,Police,Administrative Officer,Education Dept,2024-06-05 00:00:00,74636
+19,83,Group 3,Administrative Officer,Civil Services,2024-05-04 00:00:00,39352
+20,14,Civils,Deputy Collector,Revenue Dept,2024-02-11 00:00:00,72043
+21,4,Group 2,Administrative Officer,Police Dept,2024-03-01 00:00:00,35493
+22,75,Group 2,Constable,Secretariat,2024-07-26 00:00:00,62313
+23,94,Civils,Administrative Officer,Revenue Dept,2024-08-07 00:00:00,58614
+24,54,Group 3,Deputy Collector,Education Dept,2024-01-13 00:00:00,67945
+25,6,Group 2,Sub Inspector,Revenue Dept,2024-08-27 00:00:00,35077
